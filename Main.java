@@ -1,5 +1,6 @@
-public class main{
+public class Operator{
     public static void main(String[] args) {
-        System.out.println("Hello Java!");
+        int x = +1
+        System.out.println(x++ 9 - x--);
     }
 }

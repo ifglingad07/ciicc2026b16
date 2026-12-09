@@ -5,9 +5,9 @@ public class Task3{
         String c = a;
         String d = c;
 
-        a += "!";
-        b = a;
-        boolean b1 = a==b;
+        c +="!";
+        d = c;
+        boolean b1 = a.equals(b);
         boolean b2 = d.equals(b + "!");
         boolean b3 = !c.equals(a);
         

@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Primitive{
+public class {
     public static void main(String[] args) {
         byte zero = 0;
         int num = 311;

@@ -1,4 +1,4 @@
-public class StrLes {
+public class  {
     String name = "A";
 
 }
